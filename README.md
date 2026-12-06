@@ -12,7 +12,12 @@ I mostly build with **C# / .NET** and **SQL**, and like clean service layers and
 | [**GDG on Campus Sakarya website**](https://github.com/GDG-on-Campus-Sakarya/gdg-on-campus-sakarya-website) | Official community website and admin panel. I set up the Clean Architecture layers, domain model, EF Core + Identity and PostgreSQL. | .NET 8, Blazor, EF Core, PostgreSQL |
 | [**DevHub**](https://github.com/GDG-on-Campus-Sakarya/DevHub) | Platform where students discover projects and apply to join teams. I built the project discovery, creation and application flow. | Flutter, Firebase |
 | [**VetPaty**](https://github.com/cananbayrakdar/VetPaty) | Veterinary clinic appointment & patient tracking system with a REST API and an MCP server *(in progress)*. | ASP.NET Core MVC, EF Core, SQL Server, Identity |
-| [**kitap**](https://github.com/cananbayrakdar/kitap) | Console library management system with hand-written data structures. | C++ |
+
+### 📚 Coursework
+
+- [**FlowerTown**](https://github.com/cananbayrakdar/flowertown): flower shop management system with an 8-table SQL Server schema, views and a stored procedure, plus a WinForms UI *(C#, SQL Server)*
+- [**Kule Savunma Oyunu**](https://github.com/cananbayrakdar/kule-savunma-oyunu): tower defense game built around abstract classes, interfaces and polymorphism *(C#, WinForms)*
+- [**kitap**](https://github.com/cananbayrakdar/kitap): console library management system with hand-written stack, queue, BST, hash table and linked lists *(C++)*
 
 ## 🛠️ Tech
 
